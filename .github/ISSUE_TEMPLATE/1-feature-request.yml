@@ -1,0 +1,12 @@
+name: Feature request
+description: Use this template to add new functionality or expand functionality of existing code
+title: "[FEATURE]: "
+body:
+    - type: textarea
+      id: feature-description
+      attributes:
+          label: What needs to be built
+          description: Give a detailed explanation or a reference to documents on what needs to be built
+          placeholder: Be as precise as possible to prevent any miscommunication from happening
+      validations:
+          required: true

@@ -1,0 +1,39 @@
+name: Bug report
+description: Use this template when something is not working as expected
+title: "[BUG]: "
+body:
+    - type: textarea
+      id: reproduce-steps
+      attributes:
+          label: What steps did you take to find the bug?
+          description: Explain how the bug happend with the steps to be taken so that the developer can reproduce this
+          placeholder: |
+              1. Logged in as SportBit
+              2. Opened the URL /sbm/some-url
+              3. Clicked an item in the list
+      validations:
+          required: true
+    - type: textarea
+      id: expected-result
+      attributes:
+          label: What did you expect to see?
+          description: When following the steps described before, what result did you expect to see?
+          placeholder: A summary of my clicked item
+      validations:
+          required: true
+    - type: textarea
+      id: actual-result
+      attributes:
+          label: What did you actually see?
+          description: Describe what is rendered on screen, or add a screenshot. Text with error messages and/or a stacktrace is preferred for better debugging
+          placeholder: An error message "This item doesn't exist"
+      validations:
+          required: true
+    - type: textarea
+      id: additional-info
+      attributes:
+          label: Do you have any other notes for the developer working on this issue?
+          description: If there are any side-notes required to work on this issue please let us know so we can provide you with a solution in a timely manner
+          placeholder: The item was previously deleted via an external application, this might be a caching issue
+      validations:
+          required: false
