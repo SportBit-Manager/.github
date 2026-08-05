@@ -1,0 +1,33 @@
+name: Klantenservice feedback
+description: Gebruik dit formulier om feedback van een klant direct door te zetten naar de ontwikkelaars
+type: Raw
+body:
+    - type: dropdown
+      id: type-feedback
+      attributes:
+          label: Wat voor soort feedback is dit?
+          description: Kies de categorie die het beste past, zodat de juiste developer dit oppakt
+          options:
+              - Bug (iets werkt niet zoals verwacht)
+              - Feature-verzoek (klant mist functionaliteit)
+              - Vraag (klant snapt iets niet)
+              - Overig
+      validations:
+          required: true
+    - type: textarea
+      id: klant-feedback
+      attributes:
+          label: Omschrijving
+          description: Beschrijf wat er speelt
+          placeholder: |
+              Klant geeft aan dat de export naar Excel niet meer werkt sinds de laatste update
+      validations:
+          required: true
+    - type: input
+      id: klantnaam
+      attributes:
+          label: Klant(en)
+          description: Om welke klant(en) gaat het?
+          placeholder: Sportschool "Fit for Life"
+      validations:
+          required: false
